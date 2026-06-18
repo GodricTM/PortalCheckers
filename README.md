@@ -4,7 +4,7 @@ A touch-friendly checkers game made for Facebook Portal devices.
 
 Portal Checkers is a landscape Android checkers app built for sideloaded Meta Portal / Facebook Portal hardware. It supports local two-player games and play against the computer, with large touch targets and a layout designed for the Portal screen.
 
-![Portal Checkers screenshot](portal_checkers_screenshot.png)
+![Portal Checkers screenshot](screenshot.png)
 
 ## Features
 
@@ -29,8 +29,14 @@ Portal Checkers is a landscape Android checkers app built for sideloaded Meta Po
 Download the latest APK from the GitHub release, then install it with `metavr`:
 
 ```bash
-npx -y metavr app install -r PortalCheckers-v1.0-release.apk
+npx -y metavr app install -r portal-checkers.apk
 npx -y metavr app launch com.portal.checkers
+```
+
+Stable APK URL for catalogs:
+
+```text
+https://github.com/GodricTM/PortalCheckers/releases/latest/download/portal-checkers.apk
 ```
 
 ## Build From Source
@@ -53,9 +59,13 @@ Build a release APK:
 .\gradlew.bat assembleRelease
 ```
 
+For a signed release build, create `keystore.properties` from
+`keystore.properties.example` and run `assembleRelease`. The release APK will be
+written to `app/build/outputs/apk/release/app-release.apk`.
+
 ## Screenshots
 
-![Portal Checkers running on a Facebook Portal](portal_checkers_screenshot.png)
+![Portal Checkers running on a Facebook Portal](screenshot.png)
 
 ## License
 

@@ -1,0 +1,9 @@
+{
+  "name": "Portal Checkers",
+  "description": "A touch-friendly checkers game for repurposed Meta Portal / Facebook Portal devices.",
+  "package": "com.portal.checkers",
+  "category": "game",
+  "models": ["portal-plus", "portal-2019", "portal-mini", "portal-go", "portal-tv"],
+  "screenshots": ["screenshot.png"],
+  "minSdk": 28
+}
