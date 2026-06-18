@@ -1,0 +1,13 @@
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+_local/
+release/
+!release/.gitkeep
